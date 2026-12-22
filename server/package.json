@@ -1,0 +1,28 @@
+{
+  "name": "kilo-store-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express + MongoDB backend for KILO electronics store",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed/seed.js",
+    "seed:admin": "node src/seed/seedAdmin.js",
+    "ingest:qdrant": "node src/assistant/ingest.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.6",
+    "@langchain/google-genai": "^2.3.11",
+    "@qdrant/js-client-rest": "^1.21.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.5",
+    "razorpay": "^2.9.9"
+  }
+}
