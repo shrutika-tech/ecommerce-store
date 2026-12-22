@@ -53,6 +53,11 @@ export async function ingestCatalogToQdrant({ disconnect = false } = {}) {
 
   const texts = products.map(productToDocumentText);
   const vectors = await embeddings.embedDocuments(texts);
+  if (!vectors.length || !Array.isArray(vectors[0]) || vectors[0].length === 0) {
+    throw new Error(
+      `Embedding model "${cfg.embeddingModel}" returned empty vectors. Check GEMINI_API_KEY and GEMINI_EMBEDDING_MODEL in server/.env.`
+    );
+  }
   const vectorSize = vectors[0].length;
 
   const qdrant = new QdrantClient({

@@ -41,8 +41,8 @@ export function getRazorpayConfig() {
 export function getAssistantConfig() {
   return {
     geminiApiKey: process.env.GEMINI_API_KEY || '',
-    chatModel: process.env.GEMINI_CHAT_MODEL || 'gemini-2.0-flash',
-    embeddingModel: process.env.GEMINI_EMBEDDING_MODEL || 'text-embedding-004',
+    chatModel: process.env.GEMINI_CHAT_MODEL || 'gemini-2.5-flash',
+    embeddingModel: process.env.GEMINI_EMBEDDING_MODEL || 'gemini-embedding-001',
     qdrantUrl: process.env.QDRANT_URL || '',
     qdrantApiKey: process.env.QDRANT_API_KEY || '',
     qdrantCollection: process.env.QDRANT_COLLECTION || 'kilo_products',
