@@ -2,6 +2,13 @@
 
 A full-stack portfolio e-commerce application for electronics, featuring a spec-first catalog, live spec-difference compare tray, JWT authentication, persistent per-user cart, Razorpay test-mode checkout with server-side HMAC verification, a catalog-grounded shopping assistant (LangChain + Gemini + Qdrant Cloud), an admin dashboard, reviews, and wishlist.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://ecommerce-store-gamma-snowy.vercel.app
+- **Backend API health check (Render):** https://kilo-store-api.onrender.com/api/health
+
+> Note: The backend runs on Render's free tier, so the first request after idle time may take ~30–50 seconds to wake up. Razorpay checkout requires test-mode keys to be configured before processing test payments.
+
 ## Features
 
 - **Catalog & Search**: 24 seeded electronics products across 5 categories (`Laptops`, `Audio`, `Monitors`, `Peripherals`, `Power`) with pagination, category counts, price filters, sorting, and natural-language budget detection (e.g. `lightweight laptop for coding under 70000`).
